@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@master
+        uses: Homebrew/actions/setup-homebrew@main
 
       - name: Check tap syntax
         run: brew test-bot --only-tap-syntax --tap=nemored/tap
