@@ -8,16 +8,22 @@ Homebrew formulae for projects published by `nemored`.
 brew tap nemored/tap
 ```
 
-After tapping the repository, install formulae with:
+Available formulae:
+
+| Formula | Description |
+| --- | --- |
+| `goodlinks-cli` | Command-line client for the local GoodLinks HTTP API |
+
+After tapping the repository, install `goodlinks-cli` with:
 
 ```sh
-brew install <formula>
+brew install goodlinks-cli
 ```
 
 You can also install directly without tapping first:
 
 ```sh
-brew install nemored/tap/<formula>
+brew install nemored/tap/goodlinks-cli
 ```
 
 ## Adding a Formula
