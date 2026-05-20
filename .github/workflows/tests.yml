@@ -1,0 +1,19 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - trunk
+      - main
+
+jobs:
+  test-bot:
+    runs-on: macos-latest
+
+    steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@master
+
+      - name: Check tap syntax
+        run: brew test-bot --only-tap-syntax --tap=nemored/tap
